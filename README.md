@@ -13,7 +13,7 @@
 
 <p align="center">按用途分类，每条一句话说清它强在哪、适合谁；以中文可直接使用为优先，绕不开的国际主流也会保留。数据以 JSON 维护，程序与 Agent 可直接读取。</p>
 
-<p align="center">共 <strong>13</strong> 个主题、<strong>143</strong> 条资源。</p>
+<p align="center">共 <strong>13</strong> 个主题、<strong>144</strong> 条资源。</p>
 
 <p align="center">🌐 需要科学上网（8 条），其余可直接访问</p>
 
@@ -30,7 +30,7 @@
 - [📊 数据、评测与基准](#数据评测与基准)（8）
 - [🚀 应用与产品](#应用与产品)（9）
 - [🔌 MCP 与工具生态](#mcp-与工具生态)（8）
-- [🏗️ 基础设施](#基础设施)（13）
+- [🏗️ 基础设施](#基础设施)（14）
 - [🎓 学习资源](#学习资源)（9）
 
 ## 基础模型与 API
@@ -226,6 +226,7 @@
 - [Langfuse](https://langfuse.com) - 开源的 LLM 可观测平台，追踪调用与成本
 - [LangSmith](https://www.langchain.com/langsmith) - LangChain 的调试与评测平台，链路追踪清晰
 - [Helicone](https://www.helicone.ai) - LLM 网关与可观测服务，代理层一行接入
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - 开源自托管 AI API 网关，兼容 OpenAI 与 Anthropic，密钥池故障转移并按倍率预付计费
 
 ## 学习资源
 

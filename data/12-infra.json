@@ -156,5 +156,16 @@
     "pricing": "freemium",
     "status": "active",
     "added": "2026-11-22"
+  },
+  {
+    "id": "ai-panel",
+    "name": "ai-panel",
+    "url": "https://github.com/ai-dashboad/ai-panel",
+    "desc": "开源自托管 AI API 网关，兼容 OpenAI 与 Anthropic，密钥池故障转移并按倍率预付计费",
+    "vendor": "ai-dashboad",
+    "lang": "zh",
+    "pricing": "free",
+    "status": "active",
+    "added": "2026-12-18"
   }
 ]
